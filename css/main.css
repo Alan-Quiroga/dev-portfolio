@@ -462,6 +462,44 @@ header {
 .project-card:hover .project-image {
   transform: scale(1.03);
 }
+
+/* GitHub Repos */
+#github-container {
+  margin-top: 2rem;
+}
+
+#github-container .project-card {
+  transition: all 0.3s ease;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+#github-container .project-content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+#github-container .project-description {
+  flex-grow: 1;
+}
+
+.error-message, .no-repos {
+  color: var(--text-muted);
+  text-align: center;
+  grid-column: 1 / -1;
+  padding: 2rem;
+}
+
+.error-message a, .no-repos a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.error-message a:hover, .no-repos a:hover {
+  text-decoration: underline;
+}
   
   /* ===== SECCIÓN DE CERTIFICACIONES ===== */
   .certifications-section {
@@ -927,6 +965,25 @@ header {
     padding-left: 2.6rem !important;
     font-size: 0.95rem;
   }
+}
+
+/* Animación del spinner */
+.fa-spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Estado de éxito/error */
+.submit-btn [class*="fa-check"] {
+  color: #28a745;
+}
+
+.submit-btn [class*="fa-times"] {
+  color: #dc3545;
 }
 
 /* Móvil pequeño (hasta 575px) */
